@@ -17,4 +17,8 @@ OpenAI: for getting Api key and fetching results.
 [check](https://console.prisma.io/)
 ![askit7](https://github.com/Beyound3d/Askit/assets/129869652/4f438fc1-15bc-4a2f-9437-06bd38c34afa)
 
+**crisp** - business chat messenger
+[check](https://app.crisp.chat/)
+![askit8](https://github.com/Beyound3d/Askit/assets/129869652/49ce84ef-266b-42c3-9d06-cc22f4e3723e)
+
 
