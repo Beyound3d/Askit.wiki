@@ -6,8 +6,7 @@ https://github.com/Beyound3d/Askit/assets/129869652/f4644236-aff5-4882-950f-a1c6
 
 ## dashboard
 
-![askit2](https://github.com/Beyound3d/Askit/assets/129869652/143cc008-d085-4ed1-8601-097fa01a3ef3)
-
+![askit2](https://github.com/Beyound3d/Askit/assets/129869652/d0afbb52-4035-435c-847f-dea6f0214d1d)
 
 
 
