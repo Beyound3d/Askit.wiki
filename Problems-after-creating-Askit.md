@@ -9,5 +9,7 @@ use this command:
 something went wrong
 ![askit9](https://github.com/Beyound3d/Askit/assets/129869652/093eabb2-18ef-4db9-aac4-c87d0c8ac39f)
 
+internal server error
+
 
 
