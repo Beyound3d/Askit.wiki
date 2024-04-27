@@ -11,5 +11,6 @@ something went wrong
 
 internal server error
 
+![askiterror3](https://github.com/Beyound3d/Askit/assets/129869652/e3d0f2e1-09eb-4987-a274-000e31fcf28f)
 
 
